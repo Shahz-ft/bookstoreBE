@@ -101,8 +101,8 @@ exports.buyBook = async(req,res)=>{
 
             customer_email: buyerMail,
 
-            success_url: "http://localhost:5173/payment-success",
-            cancel_url: "http://localhost:5173/payment-cancel",
+            success_url: "https://bookstorefe-pi.vercel.app/payment-success",
+            cancel_url: "https://bookstorefe-pi.vercel.app/payment-cancel",
 
             metadata: {
                 bookId: String(bookData._id),
