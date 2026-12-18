@@ -1,0 +1,41 @@
+shahanabeevi12_db_user
+qI5jJrYFX5XziWPO
+
+mongodb://<db_username>:<db_password>@ac-k8gkxmf-shard-00-00.spzen1f.mongodb.net:27017,ac-k8gkxmf-shard-00-01.spzen1f.mongodb.net:27017,ac-k8gkxmf-shard-00-02.spzen1f.mongodb.net:27017/?ssl=true&replicaSet=atlas-d6ihz9-shard-0&authSource=admin
+
+mongodb+srv://<db_username>:<db_password>@cluster0.spzen1f.mongodb.net/
+
+environtmental variables are dynamic named key-value pairs stored outside the source code tht configure how software and operating systems run 
+
+dotenv is l8w8 library and utility tool that loads  environment variuables from a .env file into your application's environment (such as process.env in Node.js)
+
+Middleware is a function that runs between receiving a request and sending a response.It has access to the request (req),
+ response (res), and the next() function.In Express.js, middleware is used to perform tasks like authentication,
+  logging, error handling, and processing request data.
+
+Type	                           Purpose
+Application-level	      Middleware for the application,Middleware attached to the entire Express application
+Router-level	          Middleware for specific routers, Middleware attached to an Express Router instance.
+Built-in	              Provided by Express,Middleware provided by Express itself.
+Third-party	              Installed from npm,Middleware developed by external developers and installed usingnpm.
+Error-handling	          Handles application errors ,Used to handle errors in Express applications.
+
+in express.js next() is acallback fun tht passes control from the current middleware to the next middleware or route 
+handler in  te stack
+
+A bearer token is a security token that grants access to protected resources to whoever holds ("bears") it, 
+without requiring extra proof of identity. It is most commonly used in OAuth 2.0 and API authentication
+
+authentication-  login with credentials
+autorization - if only access 
+autorization frameworks
+
+
+Multer is an npm package commonly used in Node.js applications for handling multipart/form data, particularly for file uploads. It simplifies the process of handling file uploads by providing middleware that can be easily integrated into Express.js applications.
+
+Features of npm multer
+File Uploads: Allows uploading files from client-side forms to the server.
+Middleware: Integrates seamlessly with Express.js middleware, making it easy to handle file uploads within routes.
+File Storage: Provides options for storing uploaded files on the server, such as in-memory storage, disk storage, or using a custom storage engine.
+File Filtering: Supports filtering uploaded files based on file type, size, and other criteria.
+Error Handling: Offers error handling for file uploads, including handling file size limits, invalid file types, and other upload-related errors.
